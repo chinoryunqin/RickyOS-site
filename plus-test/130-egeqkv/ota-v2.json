@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "product": "RickyOS",
+  "board": "metalio-plus-s31",
+  "channel": "stable",
+  "status": "update_available",
+  "version": "1.3.0",
+  "file": "firmware/RickyOS-Plus-1.3.0-ota-egeqkv.bin",
+  "bytes": 6514880,
+  "sha256": "326ae8351f21299ab81cc1208b51875ab1ecb3a3ded424855bf0588839c81754",
+  "approved": true,
+  "hardwareAccepted": true,
+  "chipId": 32,
+  "flashBytes": 16777216
+}
